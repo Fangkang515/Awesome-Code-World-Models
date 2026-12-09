@@ -90,9 +90,9 @@ def table(items, lang):
             cell += f"<br>{title}"
         resources = []
         if "repo" in row:
-            resources.append("[{}]({})".format("仓库" if zh else "Repository", row["repo"]))
+            resources.append("[{}]({})".format("代码" if zh else "Code", row["repo"]))
         if "project" in row:
-            resources.append("[{}]({})".format("项目资源" if zh else "Project resources", row["project"]))
+            resources.append("[{}]({})".format("项目主页" if zh else "Project Website", row["project"]))
         if resources:
             cell += "<br>" + " · ".join(resources)
         rows.append(f"| {row['date']} | {cell} | {escaped(row[lang])} |")
