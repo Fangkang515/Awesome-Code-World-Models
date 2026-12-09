@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this repository using the metadata below."
+title: "Awesome Code World Models"
+authors:
+  - family-names: Fang
+    given-names: Shuangkang
+date-released: 2026-12-09
+url: "https://github.com/Fangkang515/Awesome-Code-World-Models"
